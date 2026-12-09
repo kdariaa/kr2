@@ -1,3 +1,3 @@
 # контрольные работы 
-[КР1](https://kdariaa.github.io/minor/)
-[КР2](https://kdariaa.github.io/minor/)
+кр1 - https://kdariaa.github.io/kr1/
+кр2 - https://kdariaa.github.io/kr2/

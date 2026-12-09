@@ -1,0 +1,98 @@
+[
+    {
+        "id": "1",
+        "title": "Lamine Yamal",
+        "vendor_code": "1101",
+        "description": "Нападающий",
+        "price": 220,
+        "img": "images/yamal.jpg"
+    },
+    {
+        "id": "2",
+        "title": "Raphinha",
+        "vendor_code": "1102",
+        "description": "Нападающий",
+        "price": 210,
+        "img": "images/raphinha.jpg"
+    },
+    {
+        "id": "3",
+        "title": "Pedri",
+        "vendor_code": "1103",
+        "description": "Полузащитник",
+        "price": 200,
+        "img": "images/pedri.jpg"
+    },
+    {
+        "id": "4",
+        "title": "Gavi",
+        "vendor_code": "1104",
+        "description": "Полузащитник",
+        "price": 190,
+        "img": "images/gavi.jpg"
+    },
+    {
+        "id": "5",
+        "title": "Dani Olmo",
+        "vendor_code": "1105",
+        "description": "Полузащитник",
+        "price": 180,
+        "img": "images/olmo.jpg"
+    },
+    {
+        "id": "6",
+        "title": "Anthony Gordon",
+        "vendor_code": "1106",
+        "description": "Нападающий",
+        "price": 170,
+        "img": "images/gordon.jpg"
+    },
+    {
+        "id": "7",
+        "title": "Pau Cubarsí",
+        "vendor_code": "1107",
+        "description": "Защитник",
+        "price": 150,
+        "img": "images/cubarsi.jpg"
+    },
+    {
+        "id": "8",
+        "title": "Joan García",
+        "vendor_code": "1108",
+        "description": "Вратарь",
+        "price": 140,
+        "img": "images/garcia.jpg"
+    },
+    {
+        "id": "9",
+        "title": "Fermín",
+        "vendor_code": "1109",
+        "description": "Полузащитник",
+        "price": 130,
+        "img": "images/fermin.jpg"
+    },
+    {
+        "id": "10",
+        "title": "Eric García",
+        "vendor_code": "1110",
+        "description": "Защитник",
+        "price": 120,
+        "img": "images/eric.jpg"
+    },
+    {
+        "id": "11",
+        "title": "Gerard Martín",
+        "vendor_code": "1111",
+        "description": "Защитник",
+        "price": 110,
+        "img": "images/martin.jpg"
+    },
+    {
+        "id": "12",
+        "title": "Xavi Espart",
+        "vendor_code": "1112",
+        "description": "Защитник",
+        "price": 100,
+        "img": "images/espart.jpg"
+    }
+]
